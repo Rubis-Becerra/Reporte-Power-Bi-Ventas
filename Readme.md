@@ -54,7 +54,7 @@ El análisis se basa en datos consolidados de **2023 y 2024**, permitiendo ident
 ![Visión General 2024](Dash_views/Dash3_Ventas_ganancias2024.jpg)
 
 
-📌 “Los datasets no se incluyen por tamaño / privacidad”
+### 📌 “Los datasets no se incluyen por tamaño / privacidad”
 ---
 
 ## 🔍 Key Business Insights
