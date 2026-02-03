@@ -1,8 +1,8 @@
 # 📊 Análisis de Ventas y Metas Comerciales | Power BI Dashboard
 
 
-### Ver Dashboard
-- Ver Dashboard Interactivo 👉
+#### - Ver Dashboard Interactivo
+👉 https://app.powerbi.com/view?r=eyJrIjoiNTBhZDA1YjktNzdiOC00ZTQwLWFjNDktYTY3YWQzY2IyOGY3IiwidCI6Ijc3MDI2YzQzLTFmNWMtNDEyYy1iNjg1LTJkNTM4Y2Q4NWIzMCIsImMiOjR9
 
 
 ## 🧠 Contexto del Proyecto
