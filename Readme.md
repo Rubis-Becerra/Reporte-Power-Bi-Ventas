@@ -1,9 +1,10 @@
 # 📊 Análisis de Ventas y Metas Comerciales | Power BI Dashboard
 
 
-#### - Ver Dashboard Interactivo
+### - Ver Dashboard Interactivo
 👉 https://app.powerbi.com/view?r=eyJrIjoiNTBhZDA1YjktNzdiOC00ZTQwLWFjNDktYTY3YWQzY2IyOGY3IiwidCI6Ijc3MDI2YzQzLTFmNWMtNDEyYy1iNjg1LTJkNTM4Y2Q4NWIzMCIsImMiOjR9
 
+---
 
 ## 🧠 Contexto del Proyecto
 Este proyecto presenta un análisis integral del desempeño comercial de una empresa retail (**Empower JMK Consulting**) a través de dashboards desarrollados en **Power BI**.
@@ -72,7 +73,6 @@ El análisis se basa en datos consolidados de **2023 y 2024**, permitiendo ident
 📌 **Insight:**  
 La empresa mantiene el cumplimiento de objetivos, pero presenta una **desaceleración del crecimiento** en 2024, reduciendo significativamente el margen de sobrecumplimiento, considerándose que la meta en 2024 es 12,68% mayor que en 2023.
 
----
 
 ### 2️⃣ Desempeño General por Sucursal
 - **Sucursal ES** lidera el ranking con un **+15,48%** sobre su meta.
@@ -82,7 +82,6 @@ La empresa mantiene el cumplimiento de objetivos, pero presenta una **desacelera
 📌 **Insight:**  
 El crecimiento no es homogéneo entre sucursales. Existen **buenas prácticas comerciales** que podrían ser replicadas en las sucursales con menor desempeño.
 
----
 
 ### 3️⃣ Análisis Mensual y Estacionalidad
 - En **2023**, los meses de **enero, marzo, mayo y junio** presentan los mayores desvíos positivos.
@@ -93,7 +92,6 @@ El crecimiento no es homogéneo entre sucursales. Existen **buenas prácticas co
 📌 **Insight:**  
 El negocio presenta una **estacionalidad clara**, con mayor dependencia del cierre de año en 2024, lo que aumenta el riesgo operativo.
 
----
 
 ### 4️⃣ Relación entre Ventas y Rentabilidad
 - En **2023**, la ganancia mensual se mantiene estable, con picos de hasta **$155 mil**.
@@ -117,7 +115,7 @@ Un mayor volumen de ventas no garantiza mayor rentabilidad. Optimizar el **mix d
 ---
 
 ## 👩🏻‍💼 Sobre mí
-Soy **Ingeniera Civil con experiencia en gestión de proyectos**, actualmente en transición al mundo de **Data Analytics & Business Intelligence**.  
+Soy **Ingeniera Civil con experiencia en gestión de proyectos**, actualmente en transición al mundo de **Data Analytics & Business Intelligence** y estudiante de **Ciencias de Datos**.  
 Mi enfoque combina análisis de datos con **visión de negocio y toma de decisiones estratégicas**.
 
 📫 **Contacto**
