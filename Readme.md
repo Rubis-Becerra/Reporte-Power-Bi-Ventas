@@ -1,19 +1,19 @@
-# 📊 Análisis de Ventas y Metas Comerciales | Power BI Dashboard
-
+## 📊 Análisis de Ventas y Metas Comerciales | Power BI Dashboard
 
 ### - Ver Dashboard Interactivo
 👉 https://app.powerbi.com/view?r=eyJrIjoiNTBhZDA1YjktNzdiOC00ZTQwLWFjNDktYTY3YWQzY2IyOGY3IiwidCI6Ijc3MDI2YzQzLTFmNWMtNDEyYy1iNjg1LTJkNTM4Y2Q4NWIzMCIsImMiOjR9
 
----
+### - Ver Tabla de Medidas en DAX
+👉 https://github.com/Rubis-Becerra/Gestion-Ventas-Sales_Dashboard/blob/main/BC2_Sales_Dashboard.SemanticModel/definition/tables/Tabla_Medidas.tmdl
 
-## 🧠 Contexto del Proyecto
+---
+### 🧠 Contexto del Proyecto
 Este proyecto presenta un análisis integral del desempeño comercial de una empresa retail (**Empower JMK Consulting**) a través de dashboards desarrollados en **Power BI**.
 
 El análisis se basa en datos consolidados de **2023 y 2024**, permitiendo identificar patrones, riesgos y oportunidades estratégicas.
 
 ---
-
-## 🎯 Objetivos del Análisis
+### 🎯 Objetivos del Análisis
 - Medir el grado de cumplimiento de las metas de facturación.
 - Comparar el desempeño interanual (2023 vs 2024).
 - Captar el desempeño de las sucursales. 
@@ -22,16 +22,14 @@ El análisis se basa en datos consolidados de **2023 y 2024**, permitiendo ident
 - Detectar categorías con mayor impacto en resultados.
 
 ---
-
-## 🛠️ Herramientas Utilizadas
+### 🛠️ Herramientas Utilizadas
 - **Power BI**: modelado de datos, visualizaciones e interacción.
 - **DAX**: métricas de facturación, metas, desvíos, acumulados...
 - **Excel / CSV**: fuente de datos
 - **GitHub**: documentación y portfolio
 
 ---
-
-## 📈 Principales KPIs Analizados
+### 📈 Principales KPIs Analizados
 - Facturación total
 - Meta de facturación
 - Diferencia Real vs Meta
@@ -39,28 +37,24 @@ El análisis se basa en datos consolidados de **2023 y 2024**, permitiendo ident
 - Ganancia mensual
 - Margen de ganancia por categoría
 
-
-## 📸 Views del Dashboard
-### Menu de Portada
+---
+### 📸 Views del Dashboard
+#### Menu de Portada
 ![Menu](Dash_views/Dash_Menu1.jpg)
 
-### Metas de Ventas 2023 - 2024
+#### Metas de Ventas 2023 - 2024
 ![Metas de Ventas 2023](Dash_views/Dash2_Metas2023.jpg)
 
 ![Metas de Ventas 2024](Dash_views/Dash2_Metas2024.jpg)
 
-### Visión General de Ventas (Ganancias) 2023 – 2024
+#### Visión General de Ventas (Ganancias) 2023 – 2024
 ![Visión General 2023](Dash_views/Dash3_Ventas_ganancias2023.jpg)
 
 ![Visión General 2024](Dash_views/Dash3_Ventas_ganancias2024.jpg)
 
-
-### 📌 “Los datasets no se incluyen por tamaño / privacidad”
 ---
-
-## 🔍 Key Business Insights
-
-### 1️⃣ Cumplimiento de Metas y Evolución Interanual
+### 🔍 Key Business Insights
+#### 1️⃣ Cumplimiento de Metas y Evolución Interanual
 - En **2023**, la empresa superó ampliamente su meta anual:
   - Facturación: **$3.505.589**
   - Meta: **$2.800.000**
@@ -73,8 +67,7 @@ El análisis se basa en datos consolidados de **2023 y 2024**, permitiendo ident
 📌 **Insight:**  
 La empresa mantiene el cumplimiento de objetivos, pero presenta una **desaceleración del crecimiento** en 2024, reduciendo significativamente el margen de sobrecumplimiento, considerándose que la meta en 2024 es 12,68% mayor que en 2023.
 
-
-### 2️⃣ Desempeño General por Sucursal
+#### 2️⃣ Desempeño General por Sucursal
 - **Sucursal ES** lidera el ranking con un **+15,48%** sobre su meta.
 - **Matriz** muestra un desempeño sólido con **+13,30%**.
 - **Sucursal MG y SP** alcanzan la meta, pero con menor eficiencia relativa arriba del **+10%**.
@@ -82,8 +75,7 @@ La empresa mantiene el cumplimiento de objetivos, pero presenta una **desacelera
 📌 **Insight:**  
 El crecimiento no es homogéneo entre sucursales. Existen **buenas prácticas comerciales** que podrían ser replicadas en las sucursales con menor desempeño.
 
-
-### 3️⃣ Análisis Mensual y Estacionalidad
+#### 3️⃣ Análisis Mensual y Estacionalidad
 - En **2023**, los meses de **enero, marzo, mayo y junio** presentan los mayores desvíos positivos.
 - En **2024**, se observan:
   - Meses con desvíos negativos (enero, mayo, julio).
@@ -92,8 +84,7 @@ El crecimiento no es homogéneo entre sucursales. Existen **buenas prácticas co
 📌 **Insight:**  
 El negocio presenta una **estacionalidad clara**, con mayor dependencia del cierre de año en 2024, lo que aumenta el riesgo operativo.
 
-
-### 4️⃣ Relación entre Ventas y Rentabilidad
+#### 4️⃣ Relación entre Ventas y Rentabilidad
 - En **2023**, la ganancia mensual se mantiene estable, con picos de hasta **$155 mil**.
 - En **2024**, la ganancia es más volátil, con mínimos cercanos a **$87 mil** y recuperación hacia fin de año con hasta **$139 mil**.
 - Por categoría:
@@ -104,8 +95,7 @@ El negocio presenta una **estacionalidad clara**, con mayor dependencia del cier
 Un mayor volumen de ventas no garantiza mayor rentabilidad. Optimizar el **mix de productos** puede mejorar el margen total del negocio.
 
 ---
-
-## 🧠 Recomendaciones de Negocio
+### 🧠 Recomendaciones de Negocio
 - Revisar metas comerciales para alinearlas al contexto real del mercado.
 - Replicar estrategias exitosas de sucursales líderes.
 - Diseñar campañas específicas para meses históricamente débiles.
@@ -113,14 +103,13 @@ Un mayor volumen de ventas no garantiza mayor rentabilidad. Optimizar el **mix d
 - Monitorear rentabilidad junto con facturación para decisiones estratégicas.
 
 ---
-
-## 👩🏻‍💼 Sobre mí
+### 👩🏻‍💼 Sobre mí
 Soy **Ingeniera Civil con experiencia en gestión de proyectos**, actualmente en transición al mundo de **Data Analytics & Business Intelligence** y estudiante de **Ciencias de Datos**.  
 Mi enfoque combina análisis de datos con **visión de negocio y toma de decisiones estratégicas**.
 
 📫 **Contacto**
 - **LinkedIn**: *www.linkedin.com/in/rubis-becerra*
-- **Portfolio Power BI**: *(agregar link)*
+- **Portfolio Power BI**: *https://bit.ly/Portfolio_Repositorio_RB*
 - **GitHub**: *https://github.com/Rubis-Becerra/Gestion-Ventas-Sales_Dashboard*
 
 💼 **Abierta a oportunidades laborales en posiciones de Analista de Datos y Business Intelligence**.
